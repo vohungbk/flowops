@@ -13,7 +13,7 @@ Sign in at the live demo with:
 
 | Role | Email | Password |
 |---|---|---|
-| Sales rep | `sarah.rep@demo.app` | `demo@2026` |
+| Sales rep | `sarah.rep@demo.flowops` | `demo@2026` |
 
 This is a shared demo account with sample data only.
 
